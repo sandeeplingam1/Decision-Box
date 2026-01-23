@@ -11,76 +11,76 @@
 
 **Plug-and-play AI decision engine delivering intelligent recommendations with governance, auditability, and measurable ROI**
 
-[Quick Start](#-quick-start) • [Features](#-features) • [API Docs](#-api-documentation) • [Architecture](docs/ARCHITECTURE.md) • [Contributing](CONTRIBUTING.md)
+[Quick Start](#quick-start) • [Features](#features) • [API Docs](#api-documentation) • [Architecture](docs/ARCHITECTURE.md) • [Contributing](CONTRIBUTING.md)
 
 </div>
 
 ---
 
-## 📋 Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Features](#-features)
-- [Quick Start](#-quick-start)
-- [Use Cases](#-use-cases)
-- [API Usage](#-api-usage)
-- [Configuration](#-configuration)
-- [Deployment](#-deployment)
-- [Documentation](#-documentation)
-- [Contributing](#-contributing)
-- [License](#-license)
+- [Overview](#overview)
+- [Features](#features)
+- [Quick Start](#quick-start)
+- [Use Cases](#use-cases)
+- [API Usage](#api-usage)
+- [Configuration](#configuration)
+- [Deployment](#deployment)
+- [Documentation](#documentation)
+- [Contributing](#contributing)
+- [License](#license)
 
-## 🎯 Overview
+## Overview
 
 DecisionBox is an **industry-standard decision engine** designed for enterprises that need intelligent, auditable, and governed decision-making at scale. It analyzes context, evaluates options, and recommends optimal actions using AI-powered reasoning.
 
 ### Why DecisionBox?
 
-- 🤖 **AI-Powered**: Leverages GPT-4 for intelligent decision reasoning
-- 🛡️ **Enterprise-Ready**: Multi-tenant, secure, with complete audit trails
-- 📊 **Measurable**: Built-in metrics prove ROI and track adoption
-- 🔒 **Governed**: Policy-based guardrails ensure safety and compliance
-- ⚡ **Fast**: Sub-500ms decision latency for typical requests
-- 🐳 **Easy Deploy**: One-command Docker setup
+- **AI-Powered**: Leverages GPT-4 for intelligent decision reasoning
+- **Enterprise-Ready**: Multi-tenant, secure, with complete audit trails
+- **Measurable**: Built-in metrics prove ROI and track adoption
+- **Governed**: Policy-based guardrails ensure safety and compliance
+- **Fast**: Sub-500ms decision latency for typical requests
+- **Easy Deploy**: One-command Docker setup
 
-## ✨ Features
+## Features
 
 ### Core Decision Engine
 
-- ✅ **AI-Powered Recommendations** - GPT-4-based reasoning with confidence scores
-- ✅ **Clear Explanations** - Every decision comes with evidence and reasoning
-- ✅ **Multiple Decision Types** - Alert triage, ticket prioritization, risk assessment, and more
-- ✅ **Graceful Fallback** - Heuristic-based decisions when AI is unavailable
+- **AI-Powered Recommendations** - GPT-4-based reasoning with confidence scores
+- **Clear Explanations** - Every decision comes with evidence and reasoning
+- **Multiple Decision Types** - Alert triage, ticket prioritization, risk assessment, and more
+- **Graceful Fallback** - Heuristic-based decisions when AI is unavailable
 
 ### Enterprise Governance
 
-- ✅ **Policy Enforcement** - Allowlists, denylists, and approval thresholds
-- ✅ **Human-in-the-Loop** - Automatic approval workflows for low-confidence decisions
-- ✅ **PII Handling** - Automatic sanitization of emails, IPs, and sensitive data
-- ✅ **Version Control** - Track policy changes over time
+- **Policy Enforcement** - Allowlists, denylists, and approval thresholds
+- **Human-in-the-Loop** - Automatic approval workflows for low-confidence decisions
+- **PII Handling** - Automatic sanitization of emails, IPs, and sensitive data
+- **Version Control** - Track policy changes over time
 
 ### Audit & Compliance
 
-- ✅ **Complete Audit Trail** - Every decision logged with full context
-- ✅ **Actor Tracking** - Know who made each request
-- ✅ **Searchable Logs** - Filter by tenant, actor, action, time range
-- ✅ **Trace IDs** - Debug distributed workflows end-to-end
+- **Complete Audit Trail** - Every decision logged with full context
+- **Actor Tracking** - Know who made each request
+- **Searchable Logs** - Filter by tenant, actor, action, time range
+- **Trace IDs** - Debug distributed workflows end-to-end
 
 ### ROI Metrics
 
-- ✅ **Adoption Rate** - Track decision usage
-- ✅ **Success Metrics** - Learn from feedback
-- ✅ **Override Tracking** - Understand human disagreement
-- ✅ **Performance Stats** - Monitor system health
+- **Adoption Rate** - Track decision usage
+- **Success Metrics** - Learn from feedback
+- **Override Tracking** - Understand human disagreement
+- **Performance Stats** - Monitor system health
 
 ### Security & Scale
 
-- ✅ **Multi-Tenant** - Complete data isolation
-- ✅ **API Key Auth** - Simple, scalable authentication
-- ✅ **Rate Limiting** - Redis-based request throttling
-- ✅ **Horizontal Scaling** - Stateless design for load balancing
+- **Multi-Tenant** - Complete data isolation
+- **API Key Auth** - Simple, scalable authentication
+- **Rate Limiting** - Redis-based request throttling
+- **Horizontal Scaling** - Stateless design for load balancing
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 
@@ -98,11 +98,11 @@ chmod +x scripts/demo.sh
 ```
 
 **That's it!** The script will:
-1. ✅ Create environment configuration
-2. ✅ Start PostgreSQL and Redis
-3. ✅ Initialize database with migrations
-4. ✅ Create demo tenant and API key
-5. ✅ Launch the API server
+1. Create environment configuration
+2. Start PostgreSQL and Redis
+3. Initialize database with migrations
+4. Create demo tenant and API key
+5. Launch the API server
 
 ### Verify Installation
 
@@ -149,9 +149,9 @@ curl -X POST http://localhost:8000/v1/decisions \
 }
 ```
 
-📖 **For detailed setup instructions, see [SETUP.md](docs/SETUP.md)**
+**For detailed setup instructions, see [SETUP.md](docs/SETUP.md)**
 
-## 🎯 Use Cases
+## Use Cases
 
 DecisionBox excels at these common enterprise workflows:
 
@@ -164,7 +164,7 @@ DecisionBox excels at these common enterprise workflows:
 | **Sales** | `sales_prioritization` | Which lead should I focus on today? |
 | **Engineering** | `issue_prioritization` | Which bug/PR is most urgent? |
 
-## 📡 API Usage
+## API Usage
 
 ### Core Endpoints
 
@@ -207,9 +207,9 @@ curl -X POST http://localhost:8000/v1/feedback \
   }'
 ```
 
-📖 **Full API documentation: http://localhost:8000/docs**
+**Full API documentation: http://localhost:8000/docs**
 
-## ⚙️ Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -240,9 +240,9 @@ RATE_LIMIT_PER_HOUR=1000
 CORS_ORIGINS=["http://localhost:3000"]
 ```
 
-📖 **See [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for all options**
+**See [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for all options**
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────────────────────────────────┐
@@ -266,9 +266,9 @@ CORS_ORIGINS=["http://localhost:3000"]
 └──────────────┘           └──────────────┘
 ```
 
-📖 **See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for details**
+**See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for details**
 
-## 🐳 Deployment
+## Deployment
 
 ### Docker Production Deployment
 
@@ -291,9 +291,9 @@ docker-compose up -d
 - [ ] Review and update CORS origins
 - [ ] Set up log aggregation
 
-📖 **Deployment guides: [docs/deployment/](docs/deployment/)**
+**Deployment guides: [docs/deployment/](docs/deployment/)**
 
-## 📚 Documentation
+## Documentation
 
 - **[SETUP.md](docs/SETUP.md)** - Detailed setup instructions
 - **[ARCHITECTURE.md](docs/ARCHITECTURE.md)** - System design and components
@@ -301,7 +301,7 @@ docker-compose up -d
 - **[API Documentation](http://localhost:8000/docs)** - Interactive Swagger UI
 - **[CONTRIBUTING.md](CONTRIBUTING.md)** - Development guide
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all tests
@@ -314,20 +314,20 @@ pytest tests/ --cov=backend --cov-report=html
 open htmlcov/index.html
 ```
 
-## 🛡️ Security
+## Security
 
 DecisionBox takes security seriously:
 
-- 🔐 API key authentication
-- 🏢 Multi-tenant data isolation
-- 🚦 Rate limiting to prevent abuse
-- 🔍 Complete audit trails
-- 🛡️ PII sanitization
-- 📝 Comprehensive logging
+- API key authentication
+- Multi-tenant data isolation
+- Rate limiting to prevent abuse
+- Complete audit trails
+- PII sanitization
+- Comprehensive logging
 
 **Report security vulnerabilities:** security@decisionbox.dev (do not file public issues)
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for:
 
@@ -336,7 +336,7 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for:
 - Testing requirements
 - Pull request process
 
-## 📊 Project Stats
+## Project Stats
 
 - **Language:** Python 3.11+
 - **Framework:** FastAPI
@@ -346,18 +346,18 @@ We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for:
 - **Lines of Code:** ~2,400
 - **Test Coverage:** Core endpoints tested
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 💬 Support
+## Support
 
-- 📖 **Documentation:** [docs/](docs/)
-- 🐛 **Bug Reports:** [GitHub Issues](https://github.com/yourusername/DecisionBox/issues)
-- 💡 **Feature Requests:** [GitHub Discussions](https://github.com/yourusername/DecisionBox/discussions)
-- 📧 **Email:** support@decisionbox.dev
+- **Documentation:** [docs/](docs/)
+- **Bug Reports:** [GitHub Issues](https://github.com/yourusername/DecisionBox/issues)
+- **Feature Requests:** [GitHub Discussions](https://github.com/yourusername/DecisionBox/discussions)
+- **Email:** support@decisionbox.dev
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 Built with:
 - [FastAPI](https://fastapi.tiangolo.com/) - Modern Python web framework
@@ -370,8 +370,8 @@ Built with:
 
 <div align="center">
 
-**Built with ❤️ for enterprises that need intelligent, auditable, and governed decision-making at scale**
+**Built for enterprises that need intelligent, auditable, and governed decision-making at scale**
 
-[⬆ Back to Top](#decisionbox)
+[Back to Top](#decisionbox)
 
 </div>

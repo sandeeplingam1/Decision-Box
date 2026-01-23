@@ -1,6 +1,6 @@
 # DecisionBox - Quick Reference Guide
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # 1. Navigate to project
@@ -14,7 +14,7 @@ chmod +x scripts/demo.sh
 open http://localhost:8000/docs
 ```
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### Core Endpoints
 
@@ -26,9 +26,9 @@ open http://localhost:8000/docs
 | `GET/POST` | `/v1/policies` | Manage policies | ✅ API Key |
 | `GET` | `/v1/audit-logs` | Query audit logs | ✅ API Key |
 | `GET` | `/v1/metrics` | Get analytics | ✅ API Key |
-| `GET` | `/health` | Health check | ❌ Public |
+| `GET` | `/health` | Health check | Public |
 
-## 💡 Common Use Cases
+## Common Use Cases
 
 ### 1. Alert Triage
 
@@ -87,7 +87,7 @@ open http://localhost:8000/docs
 }
 ```
 
-## 🛡️ Policy Examples
+## Policy Examples
 
 ### Require Approval for Low Confidence
 
@@ -121,7 +121,7 @@ open http://localhost:8000/docs
 }
 ```
 
-## 📊 Reading Metrics
+## Reading Metrics
 
 ```bash
 curl http://localhost:8000/v1/metrics?decision_type=alert_triage \
@@ -135,7 +135,7 @@ curl http://localhost:8000/v1/metrics?decision_type=alert_triage \
 - `override_rate` - % humans disagreed
 - `adoption_rate` - % with feedback
 
-## 🔍 Querying Audit Logs
+## Querying Audit Logs
 
 ```bash
 # Recent logs
@@ -151,7 +151,7 @@ curl "http://localhost:8000/v1/audit-logs?start_date=2024-01-01&end_date=2024-01
   -H "X-API-Key: YOUR_KEY"
 ```
 
-## ⚙️ Configuration
+## Configuration
 
 ### Environment Variables
 
@@ -176,7 +176,7 @@ RATE_LIMIT_PER_HOUR=1000
 CORS_ORIGINS=["http://localhost:3000"]
 ```
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### API Returns 401 Unauthorized
 
@@ -231,7 +231,7 @@ docker-compose restart postgres
 PGPASSWORD=postgres psql -h localhost -U postgres -d decisionbox -c '\l'
 ```
 
-## 📦 Docker Commands
+## Docker Commands
 
 ```bash
 # Start all services
@@ -251,7 +251,7 @@ docker-compose build backend
 docker-compose up -d backend
 ```
 
-## 🧪 Testing
+## Testing
 
 ```bash
 # Run all tests
@@ -264,7 +264,7 @@ pytest tests/ --cov=backend --cov-report=html
 pytest tests/test_decisions.py::test_create_decision_success -v
 ```
 
-## 📈 Monitoring in Production
+## Monitoring in Production
 
 ### Health Checks
 
@@ -296,7 +296,7 @@ curl http://localhost:8000/v1/metrics \
   | jq '.success_rate'
 ```
 
-## 🔐 Security Best Practices
+## Security Best Practices
 
 1. **Never commit .env file**
    ```bash
@@ -324,14 +324,14 @@ curl http://localhost:8000/v1/metrics \
    docker exec -i decisionbox-postgres psql -U postgres decisionbox < backup.sql
    ```
 
-## 🎓 Learning Resources
+## Learning Resources
 
 - **API Docs**: http://localhost:8000/docs (interactive)
 - **Architecture**: `docs/ARCHITECTURE.md`
 - **Full Guide**: `README.md`
 - **Test Examples**: `tests/`
 
-## 🆘 Getting Help
+## Getting Help
 
 1. Check logs: `docker-compose logs backend`
 2. Review audit logs: `GET /v1/audit-logs`

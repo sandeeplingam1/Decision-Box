@@ -12,7 +12,7 @@ DecisionBox is currently in active development. Security updates are provided fo
 
 We take security seriously. If you discover a security vulnerability in DecisionBox, please follow these steps:
 
-### 🚨 DO NOT create a public GitHub issue
+### DO NOT create a public GitHub issue
 
 Public disclosure of security vulnerabilities puts all users at risk. Instead:
 
@@ -123,14 +123,14 @@ We maintain a security hall of fame for researchers who responsibly disclose vul
 
 ## Security Features
 
-✅ **API Key Authentication**: Secure token-based access  
-✅ **Multi-Tenant Isolation**: Database-level data separation  
-✅ **Rate Limiting**: Prevent abuse and DDoS  
-✅ **Audit Logging**: Complete request/response tracking  
-✅ **PII Sanitization**: Automatic data redaction  
-✅ **Input Validation**: Pydantic schema validation  
-✅ **SQL Injection Protection**: ORM parameterization  
-✅ **CORS Configuration**: Origin-based access control
+- **API Key Authentication**: Secure token-based access  
+- **Multi-Tenant Isolation**: Database-level data separation  
+- **Rate Limiting**: Prevent abuse and DDoS  
+- **Audit Logging**: Complete request/response tracking  
+- **PII Sanitization**: Automatic data redaction  
+- **Input Validation**: Pydantic schema validation  
+- **SQL Injection Protection**: ORM parameterization  
+- **CORS Configuration**: Origin-based access control
 
 ## Compliance
 

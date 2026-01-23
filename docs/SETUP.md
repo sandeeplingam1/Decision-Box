@@ -525,11 +525,11 @@ After successful setup:
 
 ## Getting Help
 
-- 📖 **Documentation**: [docs/](../docs/)
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/yourusername/DecisionBox/issues)
-- 💬 **Questions**: [GitHub Discussions](https://github.com/yourusername/DecisionBox/discussions)
-- 📧 **Email**: support@decisionbox.dev
+- **Documentation**: [docs/](../docs/)
+- **Bug Reports**: [GitHub Issues](https://github.com/yourusername/DecisionBox/issues)
+- **Questions**: [GitHub Discussions](https://github.com/yourusername/DecisionBox/discussions)
+- **Email**: support@decisionbox.dev
 
 ---
 
-**Happy decision making!** 🚀
+**Happy decision making!**
