@@ -2,14 +2,14 @@
 
 # DecisionBox
 
-### Enterprise-Grade AI Decision Engine
+### AI-assisted decision support and governance
 
 [![Python 3.11+](https://img.shields.io/badge/python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.109.0-009688.svg)](https://fastapi.tiangolo.com)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Docker](https://img.shields.io/badge/docker-ready-blue.svg)](https://www.docker.com/)
 
-**Plug-and-play AI decision engine delivering intelligent recommendations with governance, auditability, and measurable ROI**
+An experimental decision-support API with policy controls, audit records and feedback tracking.
 
 [Quick Start](#quick-start) • [Features](#features) • [API Docs](#api-documentation) • [Architecture](docs/ARCHITECTURE.md) • [Contributing](CONTRIBUTING.md)
 
@@ -32,15 +32,16 @@
 
 ## Overview
 
-DecisionBox is an **industry-standard decision engine** designed for enterprises that need intelligent, auditable, and governed decision-making at scale. It analyzes context, evaluates options, and recommends optimal actions using AI-powered reasoning.
+**Status:** Prototype. No validated latency, ROI or production safety claims are made here.
+
+DecisionBox is an decision-support prototype designed for enterprises that need intelligent, auditable, and governed decision-making at scale. It analyzes context, evaluates options, and recommends optimal actions using AI-powered reasoning.
 
 ### Why DecisionBox?
 
 - **AI-Powered**: Leverages GPT-4 for intelligent decision reasoning
-- **Enterprise-Ready**: Multi-tenant, secure, with complete audit trails
-- **Measurable**: Built-in metrics prove ROI and track adoption
-- **Governed**: Policy-based guardrails ensure safety and compliance
-- **Fast**: Sub-500ms decision latency for typical requests
+- **Governance design**: Tenant-aware records, policy enforcement and audit workflows
+- **Measurement**: Metrics and feedback are intended to support evaluation
+- **Governed**: Policy-based guardrails support human oversight; compliance requires independent validation
 - **Easy Deploy**: One-command Docker setup
 
 ## Features
@@ -75,10 +76,10 @@ DecisionBox is an **industry-standard decision engine** designed for enterprises
 
 ### Security & Scale
 
-- **Multi-Tenant** - Complete data isolation
+- **Multi-Tenant** - Tenant-aware data model; isolation requires testing
 - **API Key Auth** - Simple, scalable authentication
 - **Rate Limiting** - Redis-based request throttling
-- **Horizontal Scaling** - Stateless design for load balancing
+- **Horizontal Scaling** - Stateless API design intended for load balancing
 
 ## Quick Start
 
@@ -91,8 +92,8 @@ DecisionBox is an **industry-standard decision engine** designed for enterprises
 ### One-Command Setup
 
 ```bash
-git clone https://github.com/yourusername/DecisionBox.git
-cd DecisionBox
+git clone https://github.com/sandeeplingam1/Decision-Box.git
+cd Decision-Box
 chmod +x scripts/demo.sh
 ./scripts/demo.sh
 ```
@@ -153,7 +154,7 @@ curl -X POST http://localhost:8000/v1/decisions \
 
 ## Use Cases
 
-DecisionBox excels at these common enterprise workflows:
+Example workflows for evaluating DecisionBox:
 
 | Use Case | Decision Type | Example Question |
 |----------|---------------|------------------|
@@ -325,7 +326,7 @@ DecisionBox takes security seriously:
 - PII sanitization
 - Comprehensive logging
 
-**Report security vulnerabilities:** security@decisionbox.dev (do not file public issues)
+Report suspected security vulnerabilities to the maintainer privately; do not include sensitive details in public issues.
 
 ## Contributing
 
@@ -355,7 +356,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **Documentation:** [docs/](docs/)
 - **Bug Reports:** [GitHub Issues](https://github.com/yourusername/DecisionBox/issues)
 - **Feature Requests:** [GitHub Discussions](https://github.com/yourusername/DecisionBox/discussions)
-- **Email:** support@decisionbox.dev
 
 ## Acknowledgments
 
@@ -370,7 +370,7 @@ Built with:
 
 <div align="center">
 
-**Built for enterprises that need intelligent, auditable, and governed decision-making at scale**
+**Decision support prototype — not an independently audited compliance system.**
 
 [Back to Top](#decisionbox)
 
